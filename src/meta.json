@@ -1,0 +1,14 @@
+{
+  "guid": "301c213d-4e85-4022-b395-43b0a743db84",
+  "name": "Original Title",
+  "description": "Titre affiché = titre original, ou titre anglais TMDb quand l'original n'est pas en alphabet latin.",
+  "overview": "Titres originaux pour les films, séries et collections",
+  "owner": "88nto",
+  "category": "Metadata",
+  "version": "1.1.0.0",
+  "targetAbi": "12.4.0.0",
+  "timestamp": "2026-12-12T00:00:00Z",
+  "status": "Active",
+  "autoUpdate": true,
+  "assemblies": ["Jellyfin.Plugin.OriginalTitle.dll"]
+}
